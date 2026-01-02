@@ -1,0 +1,11 @@
+Removed Pin From Net: NetName=CIS_D_11 Pin=GC2053-D4
+Removed Pin From Net: NetName=CIS_D_10 Pin=GC2053-D5
+Removed Pin From Net: NetName=CIS_D_11 Pin=U2-35
+Removed Pin From Net: NetName=CIS_D_10 Pin=U2-36
+Added Pin To Net: NetName=CIS_D_10_P Pin=GC2053-D5
+Added Pin To Net: NetName=CIS_D_10_P Pin=U2-36
+Added Net: Name=CIS_D_10_P
+Added Pin To Net: NetName=CIS_D_11_N Pin=GC2053-D4
+Added Pin To Net: NetName=CIS_D_11_N Pin=U2-35
+Added Net: Name=CIS_D_11_N
+Added Room: Name=FH8626V100

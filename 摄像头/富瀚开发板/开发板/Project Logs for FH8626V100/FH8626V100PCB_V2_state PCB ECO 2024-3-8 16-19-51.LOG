@@ -1,0 +1,3 @@
+Removed Pin From Net: NetName=MAC_RMII_CLK Pin=R159-1
+Removed Member From Class: ClassName=FH8626V100 Member=R159
+Added Room: Name=FH8626V100

@@ -1,0 +1,10 @@
+Removed Pin From Net: NetName=G Pin=C31-2
+Removed Pin From Net: NetName=G Pin=C32-2
+Removed Pin From Net: NetName=G Pin=X3-2
+Removed Pin From Net: NetName=G Pin=X3-4
+Removed Member From Class: ClassName=FH8626V100 Member=C31
+Removed Member From Class: ClassName=FH8626V100 Member=C32
+Removed Member From Class: ClassName=FH8626V100 Member=R59
+Removed Member From Class: ClassName=FH8626V100 Member=R60
+Removed Member From Class: ClassName=FH8626V100 Member=X3
+Added Room: Name=FH8626V100

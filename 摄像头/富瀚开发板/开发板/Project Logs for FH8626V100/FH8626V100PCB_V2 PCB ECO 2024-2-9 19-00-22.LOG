@@ -1,0 +1,11 @@
+Removed Pin From Net: NetName=NetU9_34 Pin=X2-1
+Removed Pin From Net: NetName=G Pin=X2-2
+Removed Pin From Net: NetName=NetC27_2 Pin=X2-3
+Removed Pin From Net: NetName=D3.3V Pin=X2-4
+Added Component: Designator=X2(50Mhz)
+Add component. Clean all parameters for all variants
+Added Pin To Net: NetName=NetC27_2 Pin=X2-1
+Added Pin To Net: NetName=D3.3V Pin=X2-2
+Added Pin To Net: NetName=NetU9_34 Pin=X2-3
+Added Pin To Net: NetName=G Pin=X2-4
+Added Room: Name=FH8626V100

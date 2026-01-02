@@ -1,0 +1,5 @@
+Added Pin To Net: NetName=GPIO_7 Pin=R1-1
+Added Pin To Net: NetName=GPIO_2 Pin=R58-1
+Added Pin To Net: NetName=GPIO_2 Pin=R110-1
+Added Pin To Net: NetName=GPIO_3 Pin=R112-1
+Added Room: Name=FH8626V100

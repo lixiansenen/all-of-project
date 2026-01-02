@@ -1,0 +1,209 @@
+Removed Pin From Net: NetName=SPI0_CLK Pin=R82-1
+Removed Pin From Net: NetName=SPI0_CLK Pin=U4-6
+Removed Pin From Net: NetName=G Pin=X1-1
+Removed Pin From Net: NetName=NetC109_1 Pin=X1-2
+Removed Pin From Net: NetName=NetC104_1 Pin=X1-3
+Added Component: Designator=C106(R0402)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "Radial Cap, Thru-Hole; 2 Leads; 0.3 in Pin Spacing"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "RAD-0.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "C0402"; VariantName = "[No Variations]"
+Added Component: Designator=R177(R0402)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "Axial Device, Thru-Hole; 2 Leads; 0.4 in Pin Spacing"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "AXIAL-0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10K 5%"; VariantName = "[No Variations]"
+Added Component: Designator=R178(R0402)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "Axial Device, Thru-Hole; 2 Leads; 0.4 in Pin Spacing"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "AXIAL-0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10K 5%"; VariantName = "[No Variations]"
+Added Component: Designator=R179(R0402)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "Axial Device, Thru-Hole; 2 Leads; 0.4 in Pin Spacing"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "AXIAL-0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10K 5%"; VariantName = "[No Variations]"
+Added Component: Designator=R196(R0402)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "Axial Device, Thru-Hole; 2 Leads; 0.4 in Pin Spacing"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "AXIAL-0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10K 5%"; VariantName = "[No Variations]"
+Added Component: Designator=R197(R0402)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "Axial Device, Thru-Hole; 2 Leads; 0.4 in Pin Spacing"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "AXIAL-0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10K 5%"; VariantName = "[No Variations]"
+Added Component: Designator=R231(R0402)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "Axial Device, Thru-Hole; 2 Leads; 0.4 in Pin Spacing"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "AXIAL-0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0R 5%"; VariantName = "[No Variations]"
+Added Component: Designator=R235(R0402)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "Axial Device, Thru-Hole; 2 Leads; 0.4 in Pin Spacing"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "AXIAL-0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10K 5%"; VariantName = "[No Variations]"
+Added Component: Designator=R237(R0402)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "Axial Device, Thru-Hole; 2 Leads; 0.4 in Pin Spacing"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "AXIAL-0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0R 5%"; VariantName = "[No Variations]"
+Added Component: Designator=R238(R0402)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "Axial Device, Thru-Hole; 2 Leads; 0.4 in Pin Spacing"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "AXIAL-0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0R 5%"; VariantName = "[No Variations]"
+Added Component: Designator=R251(R0402)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "Axial Device, Thru-Hole; 2 Leads; 0.4 in Pin Spacing"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "AXIAL-0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0R 5%"; VariantName = "[No Variations]"
+Added Component: Designator=R252(R0402)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "Axial Device, Thru-Hole; 2 Leads; 0.4 in Pin Spacing"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "AXIAL-0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0R 5%"; VariantName = "[No Variations]"
+Added Component: Designator=R253(R0402)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "Axial Device, Thru-Hole; 2 Leads; 0.4 in Pin Spacing"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "AXIAL-0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0R 5%"; VariantName = "[No Variations]"
+Added Component: Designator=R254(R0402)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "Axial Device, Thru-Hole; 2 Leads; 0.4 in Pin Spacing"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "AXIAL-0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0R 5%"; VariantName = "[No Variations]"
+Added Component: Designator=U30(SD_card)
+Add component. Clean all parameters for all variants
+Added Pin To Net: NetName=G Pin=C106-1
+Added Pin To Net: NetName=SD0_3.3V Pin=C106-2
+Added Pin To Net: NetName=CLK Pin=R45-1
+Added Pin To Net: NetName=CLK Pin=R47-2
+Added Pin To Net: NetName=SD0_3.3V Pin=R177-2
+Added Pin To Net: NetName=SD0_3.3V Pin=R178-2
+Added Pin To Net: NetName=SD0_3.3V Pin=R179-2
+Added Pin To Net: NetName=D3.3V Pin=R196-2
+Added Pin To Net: NetName=SD0_3.3V Pin=R197-2
+Added Pin To Net: NetName=SD0_CLK Pin=R231-2
+Added Pin To Net: NetName=SD0_3.3V Pin=R235-2
+Added Pin To Net: NetName=SD0_CD Pin=R237-2
+Added Pin To Net: NetName=SD0_DATA_0 Pin=R251-2
+Added Pin To Net: NetName=SD0_DATA_2 Pin=R252-2
+Added Pin To Net: NetName=SD0_DATA_3 Pin=R253-2
+Added Pin To Net: NetName=SD0_DATA_1 Pin=R254-2
+Added Pin To Net: NetName=CIS_PDN Pin=U2-28
+Added Pin To Net: NetName=CIS_RSTN Pin=U2-29
+Added Pin To Net: NetName=CIS_CLK Pin=U2-31
+Added Pin To Net: NetName=SD0_3.3V Pin=U30-4
+Added Pin To Net: NetName=G Pin=U30-6
+Added Pin To Net: NetName=G Pin=U30-10
+Added Pin To Net: NetName=G Pin=U30-11
+Added Pin To Net: NetName=G Pin=U30-12
+Added Pin To Net: NetName=G Pin=U30-13
+Added Pin To Net: NetName=NetC104_1 Pin=X1-1
+Added Pin To Net: NetName=G Pin=X1-2
+Added Pin To Net: NetName=NetC109_1 Pin=X1-3
+Added Pin To Net: NetName=NetR82_1 Pin=R82-1
+Added Pin To Net: NetName=NetR82_1 Pin=U4-6
+Added Net: Name=NetR82_1
+Added Pin To Net: NetName=NetR177_1 Pin=R177-1
+Added Pin To Net: NetName=NetR177_1 Pin=R253-1
+Added Pin To Net: NetName=NetR177_1 Pin=U30-2
+Added Net: Name=NetR177_1
+Added Pin To Net: NetName=NetR178_1 Pin=R178-1
+Added Pin To Net: NetName=NetR178_1 Pin=R252-1
+Added Pin To Net: NetName=NetR178_1 Pin=U30-1
+Added Net: Name=NetR178_1
+Added Pin To Net: NetName=NetR179_1 Pin=R179-1
+Added Pin To Net: NetName=NetR179_1 Pin=R254-1
+Added Pin To Net: NetName=NetR179_1 Pin=U30-8
+Added Net: Name=NetR179_1
+Added Pin To Net: NetName=NetR196_1 Pin=R196-1
+Added Pin To Net: NetName=NetR196_1 Pin=R237-1
+Added Pin To Net: NetName=NetR196_1 Pin=U30-9
+Added Net: Name=NetR196_1
+Added Pin To Net: NetName=NetR197_1 Pin=R197-1
+Added Pin To Net: NetName=NetR197_1 Pin=R238-1
+Added Pin To Net: NetName=NetR197_1 Pin=U30-3
+Added Net: Name=NetR197_1
+Added Pin To Net: NetName=NetR231_1 Pin=R231-1
+Added Pin To Net: NetName=NetR231_1 Pin=U30-5
+Added Net: Name=NetR231_1
+Added Pin To Net: NetName=NetR235_1 Pin=R235-1
+Added Pin To Net: NetName=NetR235_1 Pin=R251-1
+Added Pin To Net: NetName=NetR235_1 Pin=U30-7
+Added Net: Name=NetR235_1
+Added Pin To Net: NetName=SD0_CMD Pin=R238-2
+Added Net: Name=SD0_CMD
+Added Member To Class: ClassName=FH8626V100 Member=Component C106 100NF/50V
+Added Member To Class: ClassName=FH8626V100 Member=Component R177 R0402
+Added Member To Class: ClassName=FH8626V100 Member=Component R178 R0402
+Added Member To Class: ClassName=FH8626V100 Member=Component R179 R0402
+Added Member To Class: ClassName=FH8626V100 Member=Component R196 R0402
+Added Member To Class: ClassName=FH8626V100 Member=Component R197 R0402
+Added Member To Class: ClassName=FH8626V100 Member=Component R231 R0402
+Added Member To Class: ClassName=FH8626V100 Member=Component R235 R0402
+Added Member To Class: ClassName=FH8626V100 Member=Component R237 R0402
+Added Member To Class: ClassName=FH8626V100 Member=Component R238 R0402
+Added Member To Class: ClassName=FH8626V100 Member=Component R251 R0402
+Added Member To Class: ClassName=FH8626V100 Member=Component R252 R0402
+Added Member To Class: ClassName=FH8626V100 Member=Component R253 R0402
+Added Member To Class: ClassName=FH8626V100 Member=Component R254 R0402
+Added Member To Class: ClassName=FH8626V100 Member=Component U30 SD_card
+Added Room: Name=FH8626V100

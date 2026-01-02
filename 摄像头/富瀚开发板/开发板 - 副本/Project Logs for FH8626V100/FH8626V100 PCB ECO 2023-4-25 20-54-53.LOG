@@ -1,0 +1,5 @@
+Removed Pin From Net: NetName=G Pin=R57-2
+Removed Pin From Net: NetName=XI Pin=U10-30
+Removed Pin From Net: NetName=XO Pin=U10-31
+Removed Member From Class: ClassName=FH8626V100 Member=R57
+Removed Member From Class: ClassName=FH8626V100 Member=U10

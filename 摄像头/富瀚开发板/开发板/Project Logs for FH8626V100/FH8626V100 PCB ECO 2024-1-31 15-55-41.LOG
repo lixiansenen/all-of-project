@@ -1,0 +1,18 @@
+Removed Pin From Net: NetName=NetC121_1 Pin=SW1-1
+Removed Pin From Net: NetName=NetD5_2 Pin=SW1-4
+Added Component: Designator=SW1(MSK12C02)
+Add component. Clean all parameters for all variants
+Added Pin To Net: NetName=NetD5_2 Pin=SW1-1
+Added Pin To Net: NetName=NetC121_1 Pin=SW1-2
+Added Pin To Net: NetName=NetC121_1 Pin=SW1-3
+Added Pin To Net: NetName=G Pin=SW1-4
+Added Pin To Net: NetName=G Pin=SW1-4
+Added Pin To Net: NetName=G Pin=SW1-4
+Added Pin To Net: NetName=G Pin=SW1-4
+Added Member To Class: ClassName=FH8626V100 Member=Component D1 SMBJ15CA
+Added Member To Class: ClassName=FH8626V100 Member=Component D2 SMBJ15CA
+Added Member To Class: ClassName=FH8626V100 Member=Component D3 SMBJ15CA
+Added Member To Class: ClassName=FH8626V100 Member=Component D6 SMBJ15CA
+Added Member To Class: ClassName=FH8626V100 Member=Component D8 SMBJ15CA
+Added Member To Class: ClassName=FH8626V100 Member=Component D9 SMBJ15CA
+Added Room: Name=FH8626V100

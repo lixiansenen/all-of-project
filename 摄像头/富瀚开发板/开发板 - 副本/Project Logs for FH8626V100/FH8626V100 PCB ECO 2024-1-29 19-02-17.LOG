@@ -1,0 +1,63 @@
+Added Pin To Net: NetName=G Pin=C106-1
+Added Pin To Net: NetName=SD0_3.3V Pin=C106-2
+Added Pin To Net: NetName=SSI0_CSN_0 Pin=J114-2
+Added Pin To Net: NetName=NetR177_1 Pin=R177-1
+Added Pin To Net: NetName=SD0_3.3V Pin=R177-2
+Added Pin To Net: NetName=NetR178_1 Pin=R178-1
+Added Pin To Net: NetName=SD0_3.3V Pin=R178-2
+Added Pin To Net: NetName=NetR179_1 Pin=R179-1
+Added Pin To Net: NetName=SD0_3.3V Pin=R179-2
+Added Pin To Net: NetName=NetR196_1 Pin=R196-1
+Added Pin To Net: NetName=D3.3V Pin=R196-2
+Added Pin To Net: NetName=NetR197_1 Pin=R197-1
+Added Pin To Net: NetName=SD0_3.3V Pin=R197-2
+Added Pin To Net: NetName=NetR231_1 Pin=R231-1
+Added Pin To Net: NetName=SD0_CLK Pin=R231-2
+Added Pin To Net: NetName=NetR235_1 Pin=R235-1
+Added Pin To Net: NetName=SD0_3.3V Pin=R235-2
+Added Pin To Net: NetName=NetR196_1 Pin=R237-1
+Added Pin To Net: NetName=SD0_CD Pin=R237-2
+Added Pin To Net: NetName=NetR197_1 Pin=R238-1
+Added Pin To Net: NetName=SD0_CMD_RSP Pin=R238-2
+Added Pin To Net: NetName=NetR235_1 Pin=R251-1
+Added Pin To Net: NetName=SD0_DATA_0 Pin=R251-2
+Added Pin To Net: NetName=NetR178_1 Pin=R252-1
+Added Pin To Net: NetName=SD0_DATA_2 Pin=R252-2
+Added Pin To Net: NetName=NetR177_1 Pin=R253-1
+Added Pin To Net: NetName=SD0_DATA_3 Pin=R253-2
+Added Pin To Net: NetName=NetR179_1 Pin=R254-1
+Added Pin To Net: NetName=SD0_DATA_1 Pin=R254-2
+Added Pin To Net: NetName=SPI0_RXD Pin=U2-49
+Added Pin To Net: NetName=SPI0_TXD Pin=U2-50
+Added Pin To Net: NetName=SSI0_CLK Pin=U5-6
+Added Pin To Net: NetName=NetR178_1 Pin=U30-1
+Added Pin To Net: NetName=NetR177_1 Pin=U30-2
+Added Pin To Net: NetName=NetR197_1 Pin=U30-3
+Added Pin To Net: NetName=SD0_3.3V Pin=U30-4
+Added Pin To Net: NetName=NetR231_1 Pin=U30-5
+Added Pin To Net: NetName=G Pin=U30-6
+Added Pin To Net: NetName=NetR235_1 Pin=U30-7
+Added Pin To Net: NetName=NetR179_1 Pin=U30-8
+Added Pin To Net: NetName=NetR196_1 Pin=U30-9
+Added Pin To Net: NetName=G Pin=U30-10
+Added Pin To Net: NetName=G Pin=U30-11
+Added Pin To Net: NetName=G Pin=U30-12
+Added Pin To Net: NetName=G Pin=U30-13
+Change Net Name : Old Net Name=SPI0_RXD New Net Name=SSI0_RXD
+Change Net Name : Old Net Name=SPI0_TXD New Net Name=SSI0_TXD
+Added Member To Class: ClassName=FH8626V100 Member=Component C106 100NF/50V
+Added Member To Class: ClassName=FH8626V100 Member=Component R177 R0402
+Added Member To Class: ClassName=FH8626V100 Member=Component R178 R0402
+Added Member To Class: ClassName=FH8626V100 Member=Component R179 R0402
+Added Member To Class: ClassName=FH8626V100 Member=Component R196 R0402
+Added Member To Class: ClassName=FH8626V100 Member=Component R197 R0402
+Added Member To Class: ClassName=FH8626V100 Member=Component R231 R0402
+Added Member To Class: ClassName=FH8626V100 Member=Component R235 R0402
+Added Member To Class: ClassName=FH8626V100 Member=Component R237 R0402
+Added Member To Class: ClassName=FH8626V100 Member=Component R238 R0402
+Added Member To Class: ClassName=FH8626V100 Member=Component R251 R0402
+Added Member To Class: ClassName=FH8626V100 Member=Component R252 R0402
+Added Member To Class: ClassName=FH8626V100 Member=Component R253 R0402
+Added Member To Class: ClassName=FH8626V100 Member=Component R254 R0402
+Added Member To Class: ClassName=FH8626V100 Member=Component U30 SD_card
+Added Room: Name=FH8626V100

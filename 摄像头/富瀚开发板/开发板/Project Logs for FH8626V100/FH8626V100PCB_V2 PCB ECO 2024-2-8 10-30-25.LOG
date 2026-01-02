@@ -1,0 +1,6 @@
+Added Component: Designator=U13(Q13MC)
+Add component. Clean all parameters for all variants
+Added Pin To Net: NetName=RTC_XOUT Pin=U13-1
+Added Pin To Net: NetName=RTC_XIN Pin=U13-4
+Added Member To Class: ClassName=FH8626V100 Member=Component U13 Q13MC
+Added Room: Name=FH8626V100

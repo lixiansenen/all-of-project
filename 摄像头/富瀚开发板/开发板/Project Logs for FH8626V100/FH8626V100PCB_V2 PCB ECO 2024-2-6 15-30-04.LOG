@@ -1,0 +1,3 @@
+Removed Pin From Net: NetName=MICIN_AC Pin=R14-2
+Added Pin To Net: NetName=MICBIAS_AC Pin=R14-2
+Added Room: Name=FH8626V100

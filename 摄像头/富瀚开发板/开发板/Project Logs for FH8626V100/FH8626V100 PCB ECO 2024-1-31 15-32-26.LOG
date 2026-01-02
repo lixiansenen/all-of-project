@@ -1,0 +1,38 @@
+Removed Pin From Net: NetName=G Pin=D1-2
+Removed Pin From Net: NetName=USBN Pin=D2-1
+Removed Pin From Net: NetName=G Pin=D2-2
+Removed Pin From Net: NetName=USBP Pin=D3-1
+Removed Pin From Net: NetName=G Pin=D3-2
+Removed Pin From Net: NetName=NetC121_1 Pin=D6-1
+Removed Pin From Net: NetName=G Pin=D6-2
+Removed Pin From Net: NetName=USBN_1 Pin=D8-1
+Removed Pin From Net: NetName=G Pin=D8-2
+Removed Pin From Net: NetName=USBP_1 Pin=D9-1
+Removed Pin From Net: NetName=G Pin=D9-2
+Added Component: Designator=D1(SMBJ15CA)
+Add component. Clean all parameters for all variants
+Added Component: Designator=D2(SMBJ15CA)
+Add component. Clean all parameters for all variants
+Added Component: Designator=D3(SMBJ15CA)
+Add component. Clean all parameters for all variants
+Added Component: Designator=D6(SMBJ15CA)
+Add component. Clean all parameters for all variants
+Added Component: Designator=D8(SMBJ15CA)
+Add component. Clean all parameters for all variants
+Added Component: Designator=D9(SMBJ15CA)
+Add component. Clean all parameters for all variants
+Added Pin To Net: NetName=G Pin=D1-1
+Added Pin To Net: NetName=USBN Pin=D2-1
+Added Pin To Net: NetName=G Pin=D2-2
+Added Pin To Net: NetName=G Pin=D3-1
+Added Pin To Net: NetName=USBP Pin=D3-2
+Added Pin To Net: NetName=G Pin=D6-1
+Added Pin To Net: NetName=NetC121_1 Pin=D6-2
+Added Pin To Net: NetName=USBN_1 Pin=D8-1
+Added Pin To Net: NetName=G Pin=D8-2
+Added Pin To Net: NetName=G Pin=D9-1
+Added Pin To Net: NetName=USBP_1 Pin=D9-2
+Added Pin To Net: NetName=NetD1_2 Pin=D1-2
+Added Pin To Net: NetName=NetD1_2 Pin=R2-2
+Added Net: Name=NetD1_2
+Added Room: Name=FH8626V100

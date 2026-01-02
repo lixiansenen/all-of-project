@@ -1,0 +1,42 @@
+Change Component Footprint: Designator=U6 Old Footprint=WLCSP-4_L1.0-W1.0-P0.50-R2-C2-TL New Footprint=SOT-23-3_L2.9-W1.3-P0.95-LS2.4-BR
+Added Component: Designator=*(GC2503)
+Add component. Clean all parameters for all variants
+Added Pin To Net: NetName=G Pin=*-A1
+Added Pin To Net: NetName=MCLK Pin=*-A2
+Added Pin To Net: NetName=SDA Pin=*-A3
+Added Pin To Net: NetName=RSTN Pin=*-A4
+Added Pin To Net: NetName=VDDIO Pin=*-A5
+Added Pin To Net: NetName=GND Pin=*-A6
+Added Pin To Net: NetName=Net*_A7 Pin=*-A7
+Added Pin To Net: NetName=G Pin=*-A8
+Added Pin To Net: NetName=AVDD Pin=*-B1
+Added Pin To Net: NetName=GND Pin=*-B2
+Added Pin To Net: NetName=VDDIO Pin=*-B3
+Added Pin To Net: NetName=GND Pin=*-B4
+Added Pin To Net: NetName=FEYNC Pin=*-B7
+Added Pin To Net: NetName=AVDD Pin=*-B8
+Added Pin To Net: NetName=DVDD Pin=*-C1
+Added Pin To Net: NetName=SCL Pin=*-C4
+Added Pin To Net: NetName=PWDN Pin=*-C5
+Added Pin To Net: NetName=SID Pin=*-C6
+Added Pin To Net: NetName=DVDD Pin=*-C7
+Added Pin To Net: NetName=Net*_C8 Pin=*-C8
+Added Pin To Net: NetName=MCP Pin=*-D4
+Added Pin To Net: NetName=MCN Pin=*-D5
+Added Pin To Net: NetName=Net*_D8 Pin=*-D8
+Added Pin To Net: NetName=VDDIO Pin=*-E2
+Added Pin To Net: NetName=DVDD Pin=*-E3
+Added Pin To Net: NetName=MDP1 Pin=*-E4
+Added Pin To Net: NetName=MDP0 Pin=*-E5
+Added Pin To Net: NetName=MDN0 Pin=*-E6
+Added Pin To Net: NetName=GND Pin=*-E7
+Added Pin To Net: NetName=Net*_E8 Pin=*-E8
+Added Pin To Net: NetName=GND Pin=*-F3
+Added Pin To Net: NetName=MDN1 Pin=*-F4
+Added Pin To Net: NetName=MVDD Pin=*-F5
+Added Pin To Net: NetName=Net*_F8 Pin=*-F8
+Added Pin To Net: NetName=GND Pin=U6-1
+Added Pin To Net: NetName=D1.8V Pin=U6-2
+Added Pin To Net: NetName=D5.0V Pin=U6-3
+Added Member To Class: ClassName=FH8626V100 Member=Component * GC2053
+Added Member To Class: ClassName=FH8626V100 Member=Component C11 Cap Pol3

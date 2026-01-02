@@ -1,0 +1,7 @@
+Change Component Designator: OldDesignator=* NewDesignator=GC2053
+Change Net Name : Old Net Name=Net*_A7 New Net Name=NetC16_1
+Change Net Name : Old Net Name=Net*_C8 New Net Name=NetC33_2
+Change Net Name : Old Net Name=Net*_D8 New Net Name=NetC9_2
+Change Net Name : Old Net Name=Net*_E8 New Net Name=NetC5_1
+Change Net Name : Old Net Name=Net*_F8 New Net Name=NetC8_1
+Added Member To Class: ClassName=FH8626V100 Member=Component C11 Cap Pol3

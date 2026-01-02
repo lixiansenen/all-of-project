@@ -1,0 +1,6 @@
+Added Pin To Net: NetName=XOUT_RTC Pin=C80-1
+Added Pin To Net: NetName=XIN_RTC Pin=C84-1
+Added Pin To Net: NetName=XOUT_RTC Pin=U13-1
+Added Pin To Net: NetName=XIN_RTC Pin=U13-4
+Added Member To Class: ClassName=FH8626V100 Member=Component C96 100NF/50V
+Added Room: Name=FH8626V100

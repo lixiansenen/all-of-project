@@ -1,0 +1,287 @@
+Board Information Report
+Filename     : D:\桌面\实验室\资料\富瀚开发板\开发板\FH8626V100PCB_V2_state.PcbDoc
+Date         : 2024/4/9
+Time         : 19:01:54
+Time Elapsed : 00:00:00
+
+General
+    Board Size, 5905.512milsx3530mils
+    Components on board, 286
+count : 2
+
+Routing Information
+    Routing completion, 96.76%
+    Connections, 648
+    Connections routed, 627
+    Connections remaining, 21
+count : 4
+
+Layer, Arcs, Pads, Vias, Tracks, Texts, Fills, Regions, ComponentBodies
+    Top Layer, 2, 803, 0, 1938, 0, 0, 0, 0
+    Bottom Layer, 0, 0, 0, 689, 0, 0, 0, 0
+    Mechanical 1, 12, 0, 0, 0, 0, 0, 0, 0
+    Mechanical 6, 32, 0, 0, 0, 0, 0, 308, 0
+    Mechanical 13, 0, 0, 0, 40, 0, 0, 0, 10
+    Mechanical 15, 14, 0, 0, 1219, 0, 0, 1162, 0
+    Multi-Layer, 0, 126, 321, 0, 0, 0, 19, 0
+    Top Paste, 0, 0, 0, 0, 0, 0, 447, 0
+    Top Overlay, 16, 0, 0, 1870, 619, 0, 34, 0
+    Top Solder, 0, 0, 0, 0, 0, 0, 0, 0
+    Bottom Solder, 0, 0, 0, 0, 0, 0, 0, 0
+    Bottom Overlay, 0, 0, 0, 0, 0, 0, 0, 0
+    Bottom Paste, 0, 0, 0, 0, 0, 0, 0, 0
+    Drill Guide, 0, 0, 0, 0, 0, 0, 0, 0
+    Keep-Out Layer, 0, 0, 0, 0, 0, 0, 0, 0
+    Drill Drawing, 0, 0, 0, 0, 0, 0, 0, 0
+count : 16
+
+Drill Pairs, Vias
+    Top Layer - Bottom Layer, 321
+count : 1
+
+Non-Plated Hole Size, Pads, Vias
+count : 0
+
+Plated Hole Size, Pads, Vias
+    0mils, 803, 0
+    5.9mils, 0, 13
+    6mils, 0, 111
+    10mils, 0, 151
+    12mils, 0, 9
+    13mils, 0, 1
+    15mils, 0, 14
+    18mils, 0, 22
+    21.654mils, 4, 0
+    27.56mils, 2, 0
+    35.433mils, 4, 0
+    36mils, 12, 0
+    43.307mils, 8, 0
+    43.308mils, 60, 0
+    47.244mils, 24, 0
+    62.992mils, 2, 0
+    78.74mils, 2, 0
+    129.921mils, 4, 0
+count : 18
+
+Non-Plated Slot Size / Length, Pads
+count : 0
+
+Plated Slot Size / Length, Pads
+    23.622mil / 51.181mil, 2
+    23.622mil / 62.992mil, 2
+count : 2
+
+Non-Plated Square Hole Size, Pads
+count : 0
+
+Plated Square Hole Size, Pads
+count : 0
+
+Top Layer Annular Ring Size, Count
+    4mils, 111
+    4.1mils, 13
+    5mils, 15
+    7mils, 22
+    8mils, 151
+    12mils, 9
+    14.756mils, 8
+    17.716mils, 4
+    18.692mils, 1
+    19.685mils, 2
+    23.621mils, 22
+    23.622mils, 32
+    24mils, 12
+    27.558mils, 39
+    27.559mils, 2
+    66.929mils, 4
+count : 16
+
+Mid Layer Annular Ring Size, Count
+    4mils, 111
+    4.1mils, 13
+    5mils, 15
+    7mils, 22
+    8mils, 151
+    12mils, 9
+    14.756mils, 8
+    17.716mils, 4
+    18.692mils, 1
+    19.685mils, 2
+    23.621mils, 22
+    23.622mils, 32
+    24mils, 12
+    27.558mils, 39
+    27.559mils, 2
+    66.929mils, 4
+count : 16
+
+Bottom Layer Annular Ring Size, Count
+    4mils, 111
+    4.1mils, 13
+    5mils, 15
+    7mils, 22
+    8mils, 151
+    12mils, 9
+    14.756mils, 8
+    17.716mils, 4
+    18.692mils, 1
+    19.685mils, 2
+    23.621mils, 22
+    23.622mils, 32
+    24mils, 12
+    27.558mils, 39
+    27.559mils, 2
+    66.929mils, 4
+count : 16
+
+Pad Solder Mask, Count
+    1.969mils, 32
+    2mils, 682
+    4mils, 215
+count : 3
+
+Pad Paste Mask, Count
+    0mils, 929
+count : 1
+
+Pad Pwr/Gnd Expansion, Count
+    20mils, 929
+count : 1
+
+Pad Relief Conductor Width, Count
+    10mils, 929
+count : 1
+
+Pad Relief Air Gap, Count
+    10mils, 929
+count : 1
+
+Pad Relief Entries, Count
+    4, 929
+count : 1
+
+Via Solder Mask, Count
+    0mils, 9
+    4mils, 312
+count : 2
+
+Via Pwr/Gnd Expansion, Count
+    20mils, 321
+count : 1
+
+Track Width, Count
+    2mils, 1159
+    3.937mils, 100
+    5mils, 5
+    5.984mils, 26
+    5.984mils, 24
+    6mils, 1403
+    7mils, 378
+    7.874mils, 16
+    7.992mils, 8
+    8mils, 510
+    9.843mils, 4
+    10mils, 387
+    12mils, 14
+    15mils, 2
+    15.748mils, 6
+    16mils, 215
+    17mils, 5
+    18mils, 1019
+    20mils, 27
+    25mils, 405
+    30mils, 30
+    35mils, 13
+count : 22
+
+Arc Line Width, Count
+    0.2mils, 12
+    2mils, 14
+    5.906mils, 1
+    7mils, 2
+    7.874mils, 12
+    10mils, 14
+    11.811mils, 7
+    14.961mils, 2
+    15.748mils, 5
+    19.685mils, 1
+    20mils, 2
+    23.622mils, 1
+    29.528mils, 1
+    60.039mils, 2
+count : 14
+
+Arc Radius, Count
+    1.969mils, 1
+    2.95mils, 1
+    3.937mils, 1
+    3.94mils, 12
+    5mils, 7
+    5.907mils, 1
+    5.91mils, 6
+    7.48mils, 2
+    7.87mils, 3
+    7.87mils, 1
+    7.874mils, 3
+    9.84mils, 1
+    9.842mils, 2
+    10mils, 4
+    11.81mils, 1
+    13.78mils, 2
+    14.76mils, 1
+    17.717mils, 2
+    19.685mils, 2
+    25.591mils, 1
+    27.953mils, 1
+    28.648mils, 1
+    29.528mils, 1
+    30.02mils, 2
+    31.496mils, 1
+    33.465mils, 1
+    63.976mils, 2
+    79.564mils, 1
+    107.534mils, 1
+    109.306mils, 1
+    111.206mils, 1
+    118.808mils, 1
+    122.05mils, 1
+    133.608mils, 1
+    141.004mils, 1
+    279.133mils, 1
+    279.527mils, 1
+    297.028mils, 1
+    298.32mils, 1
+    650.911mils, 1
+count : 40
+
+Arc Degrees, Count
+    0, 1
+    16, 1
+    45, 6
+    90, 8
+    111, 1
+    114, 1
+    173, 1
+    180, 3
+    360, 54
+count : 9
+
+Text Height, Count
+    20mils, 612
+    30mils, 7
+count : 2
+
+Text Width, Count
+    0mils, 578
+    5mils, 34
+    10mils, 7
+count : 3
+
+Net Track Width, Count
+    1mils, 218
+    10mils, 4
+count : 2
+
+Net Via Size, Count
+    10mils, 222
+count : 1

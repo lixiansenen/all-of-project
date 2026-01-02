@@ -1,0 +1,20 @@
+Removed Pin From Net: NetName=MIC Pin=J17-1
+Added Component: Designator=C168(R0402)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "Radial Cap, Thru-Hole; 2 Leads; 0.3 in Pin Spacing"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "RAD-0.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "C0402"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=VMID_AC Pin=C7-2
+Added Pin To Net: NetName=MIC Pin=C168-1
+Added Pin To Net: NetName=MICIN_AC Pin=R14-2
+Added Pin To Net: NetName=VMID_AC Pin=R15-2
+Added Pin To Net: NetName=MIC Pin=U2-88
+Change Net Name : Old Net Name=MIC New Net Name=MICBIAS_AC
+Added Pin To Net: NetName=NetC168_2 Pin=C168-2
+Added Pin To Net: NetName=NetC168_2 Pin=J17-1
+Added Net: Name=NetC168_2
+Added Member To Class: ClassName=FH8626V100 Member=Component C168 5.6PF/50V
